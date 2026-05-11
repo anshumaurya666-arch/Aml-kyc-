@@ -1,0 +1,9 @@
+Customer_ID,Customer_Name,Transaction_Type,Transaction_Amount,Country,Risk_Level,Alert_Status
+C001,Rahul Sharma,Cash Deposit,95000,India,Medium,Review
+C002,Priya Mehta,Wire Transfer,250000,UAE,High,Escalated
+C003,Aman Verma,Cash Deposit,87000,India,Medium,False Positive
+C004,Neha Gupta,Online Transfer,150000,Singapore,High,Review
+C005,Rohit Jain,Cash Withdrawal,70000,India,Low,False Positive
+C006,Simran Kaur,Wire Transfer,300000,Hong Kong,High,Escalated
+C007,Vikas Arora,Cash Deposit,92000,India,Medium,Review
+C008,Karan Singh,Online Transfer,180000,UK,Medium,Review

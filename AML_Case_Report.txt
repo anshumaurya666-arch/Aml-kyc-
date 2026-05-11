@@ -1,0 +1,16 @@
+AML CASE REPORT
+
+Case ID: AML-001
+
+Summary: Reviewed simulated customer transactions to identify unusual
+activity.
+
+Findings: - High-value wire transfers to high-risk jurisdictions. -
+Frequent cash deposits below reporting threshold (possible
+structuring). - Rapid movement of funds between accounts.
+
+Action Taken: - Marked suspicious alerts for escalation. - Closed false
+positives after review.
+
+Conclusion: Project demonstrates practical AML investigation workflow
+and documentation process.
